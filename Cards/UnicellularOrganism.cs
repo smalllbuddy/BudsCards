@@ -15,7 +15,7 @@ namespace BudsCards
         public override void SetupCard(CardInfo cardInfo, Gun gun, ApplyCardStats cardStats, CharacterStatModifiers statModifiers, Block block)
         {
             //Edits values on card itself, which are then applied to the player in `ApplyCardStats`
-            statModifiers.sizeMultiplier = 0.5f;
+            statModifiers.sizeMultiplier = 0.7f;
             statModifiers.health = 0.9f;
             cardInfo.allowMultiple = false;
         }
@@ -35,7 +35,7 @@ namespace BudsCards
         }
         protected override string GetDescription()
         {
-            return "You will significantly decrease in size.";
+            return "";
         }
         protected override GameObject GetCardArt()
         {
@@ -49,6 +49,13 @@ namespace BudsCards
         {
             return new CardInfoStat[]
             {
+                new CardInfoStat()
+                {
+                    positive = true,
+                    stat = "Size",
+                    amount = "-30%",
+                    simepleAmount = CardInfoStat.SimpleAmount.aLotLower
+                },
                 new CardInfoStat()
                 {
                     positive = false,

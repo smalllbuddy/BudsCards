@@ -7,6 +7,7 @@ AssetsEmbedded/
 !/.Export/manifest.json
 !/.Export/icon.png
 !/.Export/README.md
+!/.Export/CHANGELOG.md
 *.lnk
 *.suo
 *.rsuser

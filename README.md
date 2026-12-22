@@ -44,6 +44,10 @@ BUILDING LOCALLY:
 
 ## Version history
 
+### 1.2.8 · December 22, 2026
+
+Updated the README with animated previews of all 20 cards, dated patch notes, a GitHub link, and instructions for building the card art. No gameplay changes.
+
 ### 1.2.7 · August 25, 2024
 
 Corrected the description of Time Slip.
