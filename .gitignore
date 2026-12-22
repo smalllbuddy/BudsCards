@@ -1,0 +1,9 @@
+.vs/
+bin/
+obj/
+Dependencies/
+AssetsEmbedded/
+.Export/
+*.user
+*.dll
+*.zip
