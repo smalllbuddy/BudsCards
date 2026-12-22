@@ -3,7 +3,16 @@ bin/
 obj/
 Dependencies/
 AssetsEmbedded/
-.Export/
+/.Export/*
+!/.Export/manifest.json
+!/.Export/icon.png
+!/.Export/README.md
+*.lnk
+*.suo
+*.rsuser
+*.userprefs
+*.pdb
+*.sln.docstates
 *.user
 *.dll
 *.zip
