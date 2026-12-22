@@ -1,6 +1,6 @@
 {
   "name": "BudsCards",
-  "version_number": "1.2.8",
+  "version_number": "1.2.9",
   "website_url": "https://github.com/smalllbuddy/BudsCards",
   "description": "Currently adds 20 high quality, balanced cards with fully animated icons.",
   "dependencies": [

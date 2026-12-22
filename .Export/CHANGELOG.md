@@ -1,5 +1,9 @@
 ## Version history
 
+### 1.2.9 · December 22, 2026
+
+Added the missing 1.2.8 notes to the README and published the full version history in the Thunderstore Changelog tab. No gameplay changes.
+
 ### 1.2.8 · December 22, 2026
 
 Updated the README with animated previews of all 20 cards, dated patch notes, a GitHub link, and instructions for building the card art. No gameplay changes.
