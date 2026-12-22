@@ -44,8 +44,6 @@ BUILDING LOCALLY:
 
 ## Version history
 
-Dates follow the [Thunderstore upload history](https://thunderstore.io/c/rounds/p/BudsCards/BudsCards/versions/) in UTC. The date for 1.0.0 comes from the original patch notes.
-
 ### 1.2.7 · August 25, 2024
 
 Corrected the description of Time Slip.
