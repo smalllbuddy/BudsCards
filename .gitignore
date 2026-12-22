@@ -7,3 +7,11 @@ AssetsEmbedded/
 *.user
 *.dll
 *.zip
+CardArt/Library/
+CardArt/Temp/
+CardArt/Logs/
+CardArt/UserSettings/
+CardArt/Build*/
+CardArt/*.csproj
+CardArt/*.sln
+CardArt/Assets/AssetBundles*
